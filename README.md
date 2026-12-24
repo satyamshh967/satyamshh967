@@ -111,7 +111,7 @@ I treat algorithmic problem-solving as a foundational software engineering pilla
       <p><b>Offline-First Peer-to-Peer Local File Sharing System</b></p>
       <ul>
         <li>Secure device-to-device high-speed file transfer across LAN/Wi-Fi without internet or external cloud relays.</li>
-        <li>Engineered a native <b>Node.js UDP multicast beacon</b> for subnet discovery paired with <b>WebRTC Data Channels</b>.</li>
+        <li>Engineered a native <b>Node.js UDP broadcast beacon</b> for subnet discovery paired with <b>WebRTC Data Channels</b>.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -126,8 +126,8 @@ I treat algorithmic problem-solving as a foundational software engineering pilla
       <h3>🧠 <a href="https://github.com/satyamshh967/smart-interview">smart-interview</a></h3>
       <p><b>Technical Interview Simulation & Candidate Evaluation Platform</b></p>
       <ul>
-        <li>Full-lifecycle interview simulator featuring timed rooms, Monaco code editor, and live audio/video feed.</li>
-        <li>Executes candidate code in <b>sandboxed runners</b> and computes multi-dimensional communication scores via <b>NLP</b>.</li>
+        <li>Full-lifecycle interview simulator featuring timed rooms, a multi-language code editor, and live audio/video feed.</li>
+        <li>Runs candidate code against test cases in a <b>C++ evaluator</b> with time and memory limits, and computes multi-dimensional communication scores via <b>NLP</b>.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/React_18-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -188,11 +188,11 @@ I treat algorithmic problem-solving as a foundational software engineering pilla
   <br>
 
 - **[collab-code](https://github.com/satyamshh967/collab-code)** — Real-time collaborative code editor with live cursor tracking, Monaco editor, and sandboxed execution.
-- **[devhub-api](https://github.com/satyamshh967/devhub-api)** — Production-ready RESTful API featuring JWT authentication, RBAC, Jest tests, and Swagger documentation.
-- **[os-internals](https://github.com/satyamshh967/os-internals)** — Implementations and experiments covering operating system scheduling, memory management, and concurrency in Java 21.
+- **[devhub-api](https://github.com/satyamshh967/devhub-api)** — REST API for managing projects, with JWT authentication, per-user ownership, Jest tests, and Swagger documentation.
+- **[os-internals](https://github.com/satyamshh967/os-internals)** — A Unix-style command shell written from scratch in Java, with pipelines, redirection, and background jobs.
 - **[yt-study](https://github.com/satyamshh967/yt-study)** — Browser extension designed to enhance learning and note-taking while watching technical YouTube videos.
-- **[shopkart-backend](https://github.com/satyamshh967/shopkart-backend)** & **[shopkart-web](https://github.com/satyamshh967/shopkart-web)** — E-commerce store and REST API with product inventory, cart management, and order processing.
-- **[mern-starter](https://github.com/satyamshh967/mern-starter)** — Full-stack MERN application exploring authentication, RESTful APIs, and state management.
+- **[shopkart-backend](https://github.com/satyamshh967/shopkart-backend)** & **[shopkart-web](https://github.com/satyamshh967/shopkart-web)** — Customer accounts API and React front end (register, log in, profile). First step of the store that became mern-starter.
+- **[mern-starter](https://github.com/satyamshh967/mern-starter)** — Full-stack MERN store with authentication, products, cart, wishlist, orders, and Razorpay payments.
 </details>
 
 ---
@@ -220,7 +220,7 @@ I treat algorithmic problem-solving as a foundational software engineering pilla
   <tr>
     <td width="100%" valign="top">
       <h4>🐧 Linux & Systems Internals</h4>
-      <p>Deepening lower-level knowledge through <b>OverTheWire Bandit</b> and POSIX shell engineering:</p>
+      <p>Deepening lower-level knowledge through <b>OverTheWire Bandit</b> and a shell written from scratch:</p>
       <ul>
         <li><b>25+ Levels Completed on Bandit</b></li>
         <li>Hands-on experience with Linux shell, SSH authentication, file permission masks, process piping & file descriptors, network sockets, environment variables, and security-oriented problem solving.</li>
